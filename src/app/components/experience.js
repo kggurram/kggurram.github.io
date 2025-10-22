@@ -7,7 +7,7 @@ const Experience = () => {
       title: "Software Engineer",
       company: "Fincita Consulting",
       logo: "https://i.imgur.com/DsoHv4t.png",
-      duration: "Sep 2024 - Apr 2025",
+      duration: "May 2024 - Aug 2025",
       location: "Toronto, CA",
       description: [
         "Designed and implemented RESTful APIs for a high-traffic e-commerce platform, leveraging optimized request handling, caching, and load balancing to improve UX and reduce latency by 40%",
