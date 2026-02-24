@@ -45,7 +45,7 @@ const Experience = () => {
       ],
     },
     {
-      title: "Software Developer Intern",
+      title: "Full Stack Developer Intern",
       company: "Andie Technologies",
       logo: "https://i.imgur.com/CNHnImt.png",
       duration: "Jan 2022 - Dec 2022",
@@ -65,12 +65,12 @@ const Experience = () => {
       ],
     },
     {
-      title: "Freelance Developer, UI/UX Designer & Music Producer",
+      title: "Freelance Engineer, UI/UX Designer & Music Producer",
       company: "Freelance",
       // logo: "https://i.imgur.com/rvmb1KG.png",
       // logo: "https://i.imgur.com/SE5yH55.png",
       logo: "https://i.imgur.com/PewCU9V.png",
-      duration: "2019 - Present",
+      duration: "Sep 2022 - Present",
       location: "Remote + Various",
       description: [
         "Developed responsive and visually stunning websites for 20+ customers across various industries, boosting client satisfaction ratings to 8.5/10",
