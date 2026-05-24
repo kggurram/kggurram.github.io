@@ -4,15 +4,16 @@ import ExperienceCard from "./experienceCard";
 const Experience = () => {
   const experiences = [
     {
-      title: "Software Engineer",
+      title: "Software Engineer Co-op",
       company: "Fincita Consulting",
       logo: "https://i.imgur.com/DsoHv4t.png",
       duration: "May 2024 - Aug 2025",
       location: "Toronto, CA",
       description: [
-        "Designed and implemented RESTful APIs for a high-traffic e-commerce platform, leveraging optimized request handling, caching, and load balancing to improve UX and reduce latency by 40%",
-        "Optimized backend architecture with MySQL query tuning and AWS Cloud Services enhancements, improving data retrieval efficiency, scalability, and reducing server response times by 25% while cutting costs by 20%",
-        "Mentored junior developers and documented backend best practices to boost productivity and knowledge transfer",
+        "Contributed to data pipelines for a high-traffic e-commerce platform, integrating real-time traffic signals across infrastructure segments to support automated load-balancing and reduce resource bottlenecks during peak demand",
+        "Conducted statistical analysis & time-series forecasting on MySQL query performance and AWS cost data to surface demand trends & allocation inefficiencies, improving retrieval speed by 25% and reducing costs by 20%",
+        "Built automated Python scripts to replace manual reporting workflows, eliminating data entry errors and freeing up team capacity for higher-value analysis tasks",
+        "Documented data workflows and analytical processes to standardize knowledge transfer across the team",
       ],
       technologies: [
         "Python",
@@ -24,7 +25,7 @@ const Experience = () => {
       ],
     },
     {
-      title: "Site Reliability Engineer Intern",
+      title: "Site Reliability Engineer Co-op",
       company: "Kinaxis",
       logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC2AhByfU85EGCxYiVghPZ72vjEO1GuWAubA&s",
       duration: "Jan 2023 - Aug 2023",
@@ -45,7 +46,7 @@ const Experience = () => {
       ],
     },
     {
-      title: "Full Stack Developer Intern",
+      title: "Full Stack Developer Co-op",
       company: "Andie Technologies",
       logo: "https://i.imgur.com/CNHnImt.png",
       duration: "Jan 2022 - Dec 2022",
